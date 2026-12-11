@@ -146,7 +146,7 @@
 
       return '<div class="shell">' +
         '<aside class="sidebar" id="sidebar">' +
-          '<div class="sidebar-brand"><img src="emblem.png" alt="شعار مركز البرج"><div><div class="bn">مركز البرج</div><div class="bs">للعلاج الطبيعي والتأهيل</div></div></div>' +
+          '<div class="sidebar-brand"><img src="135-emblem.png" alt="شعار مركز البرج"><div><div class="bn">مركز البرج</div><div class="bs">للعلاج الطبيعي والتأهيل</div></div></div>' +
           '<nav class="nav">' + nav + '</nav>' +
           '<div class="sidebar-foot"><div class="user-chip" data-act="nav.account">' +
             '<div class="avatar">' + UI.esc(UI.initials(u.name)) + '</div>' +
