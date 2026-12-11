@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>مركز البرج للعلاج الطبيعي والتأهيل — نظام الإدارة</title>
+<meta name="description" content="نظام إدارة مركز البرج للعلاج الطبيعي والتأهيل بأشمون — نسخة تجريبية">
+<meta name="theme-color" content="#0B346A">
+<link rel="manifest" href="134-manifest.webmanifest">
+<link rel="icon" type="image/png" href="135-emblem.png">
+<link rel="apple-touch-icon" href="135-emblem.png">
+<link rel="preload" href="137-nsa-arabic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="138-nsa-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="114-app.css">
+<link rel="stylesheet" href="115-app2.css">
+</head>
+<body>
+<div id="app" class="app-root"></div>
+<div id="toast-host" class="toast-host" aria-live="polite" aria-atomic="true"></div>
+<div id="modal-host" class="modal-host" hidden></div>
+
+<script src="116-core.js"></script>
+<script src="117-db.js"></script>
+<script src="118-seed.js"></script>
+<script src="119-seed2.js"></script>
+<script src="120-ui.js"></script>
+<script src="121-app-core.js"></script>
+<script src="123-v-auth.js"></script>
+<script src="124-v-patients.js"></script>
+<script src="125-v-patient-file.js"></script>
+<script src="126-v-appointments.js"></script>
+<script src="127-v-invoices.js"></script>
+<script src="128-v-invoice-edit.js"></script>
+<script src="129-v-money.js"></script>
+<script src="130-v-services.js"></script>
+<script src="131-v-admin.js"></script>
+<script src="132-v-reports.js"></script>
+<script src="133-v-monthly.js"></script>
+<script src="122-app.js"></script>
+<script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', function () {
+    navigator.serviceWorker.register('sw.js').catch(function () {});
+  });
+}
+</script>
+</body>
+</html>
